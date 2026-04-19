@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "skills": {
+    "huashu-nuwa": {
+      "source": "alchaincyf/nuwa-skill",
+      "sourceType": "github",
+      "computedHash": "89ef170157c9e1e0fcfc0793a69b7ea6be3d0da9f2106f0240641985eea2601b"
+    }
+  }
+}
